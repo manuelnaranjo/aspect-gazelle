@@ -10,6 +10,7 @@ import (
 	"github.com/aspect-build/aspect-gazelle/treesitter/java"
 	"github.com/aspect-build/aspect-gazelle/treesitter/json"
 	"github.com/aspect-build/aspect-gazelle/treesitter/kotlin"
+	"github.com/aspect-build/aspect-gazelle/treesitter/perl"
 	"github.com/aspect-build/aspect-gazelle/treesitter/python"
 	"github.com/aspect-build/aspect-gazelle/treesitter/ruby"
 	"github.com/aspect-build/aspect-gazelle/treesitter/rust"
@@ -71,6 +72,8 @@ func toTreeLanguage(fileName string, queries plugin.NamedQueries) treesitter.Lan
 		return treesitter.NewLanguage(treesitter.JSON, json.LanguagePtr())
 	case treesitter.Kotlin:
 		return treesitter.NewLanguage(treesitter.Kotlin, kotlin.LanguagePtr())
+	case treesitter.Perl:
+		return treesitter.NewLanguage(treesitter.Perl, perl.LanguagePtr())
 	case treesitter.Python:
 		return treesitter.NewLanguage(treesitter.Python, python.LanguagePtr())
 	case treesitter.Ruby:

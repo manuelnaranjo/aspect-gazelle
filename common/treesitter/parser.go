@@ -54,6 +54,7 @@ const (
 	Go          LanguageGrammar = "go"
 	Rust        LanguageGrammar = "rust"
 	Ruby        LanguageGrammar = "ruby"
+	Perl        LanguageGrammar = "perl"
 	HCL         LanguageGrammar = "hcl"
 	Python      LanguageGrammar = "python"
 )
@@ -188,6 +189,11 @@ var extLanguages = map[string]LanguageGrammar{
 	"py":  Python,
 	"pyw": Python,
 	"pyi": Python,
+
+	"pl":   Perl,
+	"pm":   Perl,
+	"t":    Perl,
+	"psgi": Perl,
 }
 
 // In theory, this is a mirror of

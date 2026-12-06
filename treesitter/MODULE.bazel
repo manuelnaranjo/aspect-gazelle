@@ -143,6 +143,19 @@ filegroup(
     urls = ["https://github.com/tree-sitter/tree-sitter-ruby/archive/v0.23.1.tar.gz"],
 )
 
+http_archive(
+    name = "tree-sitter-perl",
+    build_file_content = """
+filegroup(
+    name = "srcs",
+    srcs = glob(["src/**/*.c", "src/**/*.h"]),
+    visibility = ["//visibility:public"],
+)
+""",
+    sha256 = "dd9733b1c6345dcbc1f00d513667b6611ecf0ce48484c9d79135f66242abfb47",
+    urls = ["https://github.com/tree-sitter-perl/tree-sitter-perl/releases/download/v2.1.2/tree-sitter-perl.tar.gz"],
+)
+
 ####### Dev dependencies ########
 
 bazel_dep(name = "bazel_skylib", version = "1.8.2", dev_dependency = True)  # for build_test

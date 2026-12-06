@@ -1,0 +1,13 @@
+load("@rules_go//go:def.bzl", "go_library")
+
+go_library(
+    name = "perl",
+    srcs = [
+        "binding.go",
+        "@tree-sitter-perl//:srcs",
+    ],
+    cgo = True,
+    copts = ["-Iexternal/+_repo_rules+tree-sitter-perl/src"],
+    importpath = "github.com/aspect-build/aspect-gazelle/treesitter/perl",
+    visibility = ["//visibility:public"],
+)

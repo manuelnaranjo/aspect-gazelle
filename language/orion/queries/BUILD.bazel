@@ -19,6 +19,7 @@ go_library(
         "@aspect_go_treesitter_grammars//java",
         "@aspect_go_treesitter_grammars//json",
         "@aspect_go_treesitter_grammars//kotlin",
+        "@aspect_go_treesitter_grammars//perl",
         "@aspect_go_treesitter_grammars//python",
         "@aspect_go_treesitter_grammars//ruby",
         "@aspect_go_treesitter_grammars//rust",
